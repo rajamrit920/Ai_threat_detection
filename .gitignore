@@ -1,0 +1,13 @@
+venv/
+env/
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+*.pt
+*.pth
+*.joblib
+*.csv
+data/
+models/
+node_modules/

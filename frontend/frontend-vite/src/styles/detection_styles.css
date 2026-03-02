@@ -1,0 +1,104 @@
+/* ========== Detection Output Styles ========== */
+.detection-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 150px;
+}
+
+.detection-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 8px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 6px;
+}
+
+.status-icon {
+    font-size: 20px;
+    animation: iconPulse 2s infinite;
+}
+
+.status-text {
+    font-size: 14px;
+    font-weight: 700;
+    color: rgba(159, 223, 245, 0.8);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.status-text.active {
+    color: #ff6b6b;
+    text-shadow: 0 0 10px rgba(255, 68, 68, 0.5);
+}
+
+.detection-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.detection-item {
+    background: rgba(59, 226, 255, 0.05);
+    border: 1px solid rgba(59, 226, 255, 0.2);
+    border-radius: 6px;
+    padding: 8px;
+}
+
+.detection-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.detection-class {
+    font-weight: 700;
+    color: var(--cyan-glow);
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.detection-confidence {
+    font-size: 12px;
+    color: #00ff00;
+    font-weight: 600;
+}
+
+.detection-coords {
+    display: flex;
+    gap: 6px;
+    font-size: 11px;
+    font-family: 'Courier New', monospace;
+    color: rgba(159, 223, 245, 0.6);
+}
+
+.coord-label {
+    color: rgba(159, 223, 245, 0.4);
+}
+
+.coord-value {
+    color: rgba(59, 226, 255, 0.8);
+}
+
+.detection-timestamp {
+    font-size: 10px;
+    color: rgba(159, 223, 245, 0.4);
+    text-align: center;
+    margin-top: 4px;
+    font-family: 'Courier New', monospace;
+}
+
+.model-info {
+    font-size: 9px;
+    color: rgba(159, 223, 245, 0.3);
+    text-align: center;
+    font-family: 'Courier New', monospace;
+    margin-top: 4px;
+    padding-top: 4px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}

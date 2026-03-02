@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  color: #d7eaff;
+  background-color: #020b17;
+  overflow-x: hidden;
+}
+
+h3 {
+  margin: 5px 0 15px;
+  color: #8fd3ff;
+  text-shadow: 0 0 8px #009dff;
+}
